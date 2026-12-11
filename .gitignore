@@ -1,0 +1,10 @@
+build/
+build-*/
+.build-src/
+comp9
+archive9
+enwik9
+*.o
+*.d
+*.orig
+.DS_Store
